@@ -3,13 +3,13 @@
 Ejercicio de POO en Java que modela un sistema de órdenes de compra con clientes y productos.
 
 ## Estructura del proyecto
-ProyectoOrdenCompra/
-├── src/
-│   ├── OrdenCompra.java
-│   ├── Cliente.java
-│   ├── Producto.java
-│   └── EjemploOrdenes.java
-```
+
+    ProyectoOrdenCompra/
+    ├── src/
+    │   ├── OrdenCompra.java
+    │   ├── Cliente.java
+    │   ├── Producto.java
+    │   └── EjemploOrdenes.java
 
 ## Clases
 
@@ -23,7 +23,7 @@ Nombre y apellido. Solo getters. Constructor inicializa los dos atributos.
 Clase principal con id autoincremental, descripción, fecha, cliente y array de 4 productos.
 
 - `addProducto(Producto p)` — añade al primer hueco libre del array
-- `calcularTotal()` — suma los precios de todos los productos
+- `calcularTotal()` — suma los precios de todos los productos  
 - `detalle()` — devuelve un String con toda la información de la orden
 - Solo setters para `cliente` y `fecha`
 
